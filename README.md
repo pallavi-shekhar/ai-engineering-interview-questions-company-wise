@@ -229,7 +229,7 @@
 - Design permission-aware retrieval: users must never see content they can't access in the source system.
   - Asked at: [Microsoft](#microsoft), [Databricks](#databricks), [Glean](#glean), [Palantir](#palantir)
 - Compare HNSW, IVF-PQ and flat indexes. How do you pick, and what does recall@k cost in latency?
-  - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) and [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work)
+  - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) and [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw)
 - How do you handle tables, figures and multi-column PDFs in a retrieval pipeline?
 - How do you keep an index fresh when the underlying corpus changes continuously?
   - Asked at: [Perplexity](#perplexity), [Cursor](#cursor-anysphere)
