@@ -284,7 +284,7 @@
   - Answer: [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
 - How does QLoRA achieve its memory reduction, and what are the quantization trade-offs?
   - Asked at: [Hugging Face](#hugging-face)
-  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
+  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work) and [How does QLoRA fine-tune on one GPU?](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora)
 - Compare LoRA, prefix tuning, prompt tuning and full fine-tuning. When would you choose each?
   - Asked at: [Sarvam AI](#sarvam-ai), [Apple](#apple)
   - Answer: [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work) and [How does Prefix Tuning work?](https://outcomeschool.com/blog/how-does-prefix-tuning-work)
