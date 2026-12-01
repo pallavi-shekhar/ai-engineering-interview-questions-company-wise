@@ -1340,6 +1340,7 @@
 #### Evaluation and Observability
 
 - How do you monitor a deployed ranking model for drift, and what triggers a retrain?
+  - Answer: [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
 
 #### Behavioral and Culture
 
