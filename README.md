@@ -351,6 +351,7 @@
 - How do you handle PII in prompts, logs and training data?
   - Asked at: [Abridge](#abridge)
 - What is mechanistic interpretability and why do labs invest in it?
+  - Answer: [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
 - How would you audit a deployed model for differential performance across user groups?
   - Asked at: [Microsoft](#microsoft)
 - Design a red-teaming programme for a model you are about to release.
