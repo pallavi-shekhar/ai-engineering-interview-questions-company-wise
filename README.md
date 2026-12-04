@@ -219,7 +219,7 @@
   - Answer: [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work)
 - How would you evaluate the quality of a RAG pipeline: retrieval and generation separately?
   - Asked at: [Cohere](#cohere)
-  - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation)
+  - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation) and [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation)
 - What is HyDE (hypothetical document embeddings) and when does it outperform standard dense retrieval?
   - Answer: [How does HyDE work in RAG?](https://outcomeschool.com/blog/how-does-hyde-work)
 - How does agentic RAG differ from standard RAG, and when is the extra complexity justified?
