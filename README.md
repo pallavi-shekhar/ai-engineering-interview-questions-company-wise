@@ -1144,6 +1144,7 @@
 - How do you handle data imbalance, collinearity, feature selection and regularization?
   - Answer: [Feature Engineering in Machine Learning](https://outcomeschool.com/blog/feature-engineering) and [Regularization in Machine Learning: L1 vs L2](https://outcomeschool.com/blog/regularization-in-machine-learning)
 - Explain how you would design and evaluate an A/B test. What is a p-value and how do you interpret it here?
+  - Answer: [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 - What is Maximum Likelihood Estimation and how does it differ from Bayesian inference?
 
 #### LLM Internals and Architecture
