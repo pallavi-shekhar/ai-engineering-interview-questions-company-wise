@@ -562,7 +562,7 @@
 #### LLM Internals and Architecture
 
 - Explain self-attention. What is its computational complexity, and what are your options when contexts get long?
-  - Answer: [Self Attention in Transformers](https://outcomeschool.com/blog/self-attention-in-transformers) and [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
+  - Answer: [Self Attention in Transformers](https://outcomeschool.com/blog/self-attention-in-transformers) and [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work) and [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
 - What is the relationship between cross-entropy, KL divergence and perplexity, and why is cross-entropy the training loss for language models?
   - Answer: [Math Behind Cross-Entropy Loss](https://outcomeschool.com/blog/math-behind-cross-entropy-loss) and [What is KL Divergence? The Math Explained Step by Step](https://outcomeschool.com/blog/kl-divergence)
 - What is the effect of adjusting an LLM's context window size?
