@@ -1142,7 +1142,7 @@
 - Discuss precision, recall and F1: when would you prioritise one over the others?
   - Answer: [Precision vs Recall](https://outcomeschool.com/blog/precision-vs-recall) and [How does a confusion matrix work?](https://outcomeschool.com/blog/confusion-matrix)
 - How do you handle data imbalance, collinearity, feature selection and regularization?
-  - Answer: [Feature Engineering in Machine Learning](https://outcomeschool.com/blog/feature-engineering) and [Regularization in Machine Learning: L1 vs L2](https://outcomeschool.com/blog/regularization-in-machine-learning)
+  - Answer: [Feature Engineering in Machine Learning](https://outcomeschool.com/blog/feature-engineering) and [Regularization in Machine Learning: L1 vs L2](https://outcomeschool.com/blog/regularization-in-machine-learning) and [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 - Explain how you would design and evaluate an A/B test. What is a p-value and how do you interpret it here?
   - Answer: [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 - What is Maximum Likelihood Estimation and how does it differ from Bayesian inference?
