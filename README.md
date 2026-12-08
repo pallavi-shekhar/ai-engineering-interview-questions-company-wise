@@ -1288,7 +1288,7 @@
 #### Inference, Serving and GPU Performance
 
 - The onboard compute budget is fixed. Walk me through quantizing and pruning a vision model without losing recall on small objects.
-  - Answer: [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
+  - Answer: [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work) and [How does Model Pruning work?](https://outcomeschool.com/blog/model-pruning)
 
 #### AI System Design
 
