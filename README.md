@@ -229,7 +229,7 @@
 - Design permission-aware retrieval: users must never see content they can't access in the source system.
   - Asked at: [Microsoft](#microsoft), [Databricks](#databricks), [Glean](#glean), [Palantir](#palantir)
 - Compare HNSW, IVF-PQ and flat indexes. How do you pick, and what does recall@k cost in latency?
-  - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) and [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw)
+  - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) and [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw) and [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
 - How do you handle tables, figures and multi-column PDFs in a retrieval pipeline?
 - How do you keep an index fresh when the underlying corpus changes continuously?
   - Asked at: [Perplexity](#perplexity), [Cursor](#cursor-anysphere)
@@ -827,7 +827,7 @@
 - You have an embedding model and a reranker. Why sell both? Design the two-stage retrieval pipeline and tell me when the reranker earns its latency.
   - Answer: [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work)
 - An enterprise wants semantic search over ~100M documents but is balking at vector-index cost. Walk me through embedding compression options and the maths.
-  - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work)
+  - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
 - How would you evaluate multilingual retrieval quality when employees query in French and Korean over mostly-English documents?
 - A customer 10x'd their indexed documents and reports answer quality “got noticeably worse.” Drive the investigation.
 
