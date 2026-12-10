@@ -1925,7 +1925,7 @@
 #### Multimodal, Speech and Voice AI
 
 - Our audio is a clinic room: two or three speakers, background noise, accents, and a vocabulary full of drug names. How would you build and improve the ASR for that?
-  - Answer: [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents)
+  - Answer: [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents) and [How do you fine-tune an ASR model on a new domain or accent?](https://outcomeschool.com/blog/asr-fine-tuning)
 
 ### Figure AI
 
