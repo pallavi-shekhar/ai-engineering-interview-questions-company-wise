@@ -877,6 +877,7 @@
 - FP8 training at 671B scale is hard. What actually breaks in low precision, and how do you make it stable?
   - Answer: [How does Mixed Precision Training work?](https://outcomeschool.com/blog/mixed-precision-training)
 - How do you build a training dataset without triggering model collapse when much of your data is synthetic?
+  - Answer: [How does Model Collapse work?](https://outcomeschool.com/blog/model-collapse)
 - DualPipe overlaps computation and communication in training. Why is that overlap the whole game at this scale, and what is the trade-off?
 
 #### Behavioral and Culture
