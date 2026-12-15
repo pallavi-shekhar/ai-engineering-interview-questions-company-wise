@@ -347,7 +347,7 @@
   - Answer: [What is RLAIF? Reinforcement Learning from AI Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif)
 - How do you prevent an agent with tool access from exfiltrating data via a malicious web page?
   - Asked at: [OpenAI](#openai)
-  - Answer: [Prompt Injection in LLMs](https://outcomeschool.com/blog/prompt-injection-in-llms)
+  - Answer: [Prompt Injection in LLMs](https://outcomeschool.com/blog/prompt-injection-in-llms) and [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security)
 - How do you handle PII in prompts, logs and training data?
   - Asked at: [Abridge](#abridge)
 - What is mechanistic interpretability and why do labs invest in it?
@@ -516,7 +516,7 @@
 #### Safety, Security and Responsible AI
 
 - Your agent reads inbound email and can send replies and search internal docs. Walk me through the prompt-injection attack surface and your defences.
-  - Answer: [Prompt Injection in LLMs](https://outcomeschool.com/blog/prompt-injection-in-llms)
+  - Answer: [Prompt Injection in LLMs](https://outcomeschool.com/blog/prompt-injection-in-llms) and [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security)
 - What do you see as the most pressing unsolved problem in AI alignment?
 - How would you balance performance optimisation with model interpretability?
 - How would you approach designing a system to ensure the safe deployment of AI models in production?
@@ -592,6 +592,7 @@
 
 - How do you approach GenAI safety in consumer products?
 - How would you design safeguards for an AI system that can take actions on behalf of a user?
+  - Answer: [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security)
 
 #### Applied and Forward-Deployed Scenarios
 
