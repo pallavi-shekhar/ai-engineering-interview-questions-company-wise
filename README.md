@@ -405,6 +405,7 @@
   - Asked at: [Palantir](#palantir)
 - Design a Text-to-SQL system over a warehouse with thousands of tables.
   - Asked at: [Databricks](#databricks), [Palantir](#palantir)
+  - Answer: [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 - Design a meeting assistant: recording, diarisation, summary, action items, integrations.
   - Asked at: [Microsoft](#microsoft)
 - Design an LLM gateway: routing across providers, failover, caching, budgets and rate limits.
