@@ -133,7 +133,7 @@
   - Asked at: [Alibaba](#alibaba-qwen), [Sarvam AI](#sarvam-ai), [Hugging Face](#hugging-face)
   - Answer: [Byte Pair Encoding](https://outcomeschool.com/blog/bpe-in-llms) and [Tokenization in Large Language Models (LLMs)](https://www.youtube.com/watch?v=sK2s9I84EVI) and [Tokenization in LLMs](https://outcomeschool.com/blog/tokenization-in-llms)
 - What is positional encoding in transformers, and how has it evolved (sinusoidal → learned → RoPE → ALiBi)?
-  - Answer: [Positional Embeddings in LLMs](https://outcomeschool.substack.com/p/positional-embeddings-in-llms) and [Math Behind RoPE (Rotary Position Embedding)](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
+  - Answer: [Positional Embeddings in LLMs](https://outcomeschool.substack.com/p/positional-embeddings-in-llms), [Math Behind RoPE (Rotary Position Embedding)](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding), and [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
 - Explain RoPE and how position interpolation / YaRN extend context beyond the trained length.
   - Asked at: [Meta](#meta-superintelligence-labs-fair-llama), [Moonshot AI](#moonshot-ai-kimi), [Alibaba](#alibaba-qwen)
   - Answer: [Math Behind RoPE (Rotary Position Embedding)](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
