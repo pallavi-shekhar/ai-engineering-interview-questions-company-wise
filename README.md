@@ -1961,6 +1961,7 @@
 #### Multimodal, Speech and Voice AI
 
 - What is a vision-language-action model, and how is it different from an LLM with tools?
+  - Answer: [What are Vision-Language-Action (VLA) Models and How Do They Work?](https://outcomeschool.com/blog/vision-language-action-model-vla)
 - Helix splits into a large slow model and a small fast one. Why not run a single end-to-end network?
 - Explain action chunking. Why predict a sequence of future actions instead of the next one?
 
