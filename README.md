@@ -293,7 +293,7 @@
   - Answer: [Continual Learning in LLMs](https://outcomeschool.com/blog/continual-learning-in-llms)
 - Prompting, RAG or fine-tuning: give me your decision framework with cost and latency attached.
   - Asked at: [OpenAI](#openai), [Mistral AI](#mistral-ai), [Cohere](#cohere), [Microsoft](#microsoft), [Databricks](#databricks), [Glean](#glean)
-  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk)
+  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 - Do the GPU memory maths for full fine-tuning a 7B model in bf16 with Adam. Now with LoRA.
   - Asked at: [Mistral AI](#mistral-ai), [Hugging Face](#hugging-face)
 - What is RLVR (RL with verifiable rewards) and where does it beat a learned reward model?
@@ -1373,7 +1373,7 @@
 #### Fine-Tuning, Post-Training and Alignment
 
 - When would you fine-tune instead of using RAG or prompt engineering, and if you do, LoRA or full fine-tuning?
-  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work)
+  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work) and [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 
 #### Evaluation and Observability
 
@@ -1382,6 +1382,7 @@
 #### Applied and Forward-Deployed Scenarios
 
 - A customer insists on fine-tuning an open model on their support tickets because “we want our own model.” You think RAG solves it. What do you do?
+  - Answer: [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 - An agent you shipped four months ago runs on a base model being deprecated in 60 days. How do you swap the model without regressing quality, and what had to be in place beforehand?
 
 ### Groq
@@ -1789,7 +1790,7 @@
 - How would you chunk and embed heterogeneous enterprise content: Slack threads, Jira tickets, Google Docs, PDFs?
   - Answer: [Chunking Strategies for RAG](https://outcomeschool.com/blog/chunking-strategies-for-rag)
 - Why is RAG the right architecture for an enterprise assistant instead of fine-tuning on the company's data? Where does RAG break?
-  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk)
+  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 
 #### Agents and Tool Use
 
