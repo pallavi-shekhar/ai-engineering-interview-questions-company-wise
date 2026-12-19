@@ -806,6 +806,7 @@
 #### AI System Design
 
 - Design an on-prem deployment of an open-weight model for a European bank that cannot send data to any external API.
+  - Answer: [How to Deploy an LLM in Production?](https://outcomeschool.com/blog/llm-deployment-in-production)
 
 ### Cohere
 
