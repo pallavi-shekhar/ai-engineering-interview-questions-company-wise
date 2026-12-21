@@ -916,7 +916,7 @@
 #### RAG and Retrieval
 
 - For a long-context assistant, when is a 1M-token context window the right tool, and when should you use retrieval instead?
-  - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)
+  - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms) and [RAG vs CAG](https://outcomeschool.com/blog/rag-vs-cag)
 
 #### Fine-Tuning, Post-Training and Alignment
 
@@ -1614,7 +1614,7 @@
 #### RAG and Retrieval
 
 - Long context windows keep getting cheaper. Why not drop retrieval and stuff the whole repo into context for every request?
-  - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms) and [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
+  - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms) and [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work) and [RAG vs CAG](https://outcomeschool.com/blog/rag-vs-cag)
 
 #### Agents and Tool Use
 
@@ -1745,7 +1745,7 @@
 - A lawyer asks about a 200-page credit agreement where the operative clause on page 140 depends on a defined term on page 8. How do you build retrieval that gets this right?
   - Answer: [Chunking Strategies for RAG](https://outcomeschool.com/blog/chunking-strategies-for-rag) and [How does Contextual Retrieval work?](https://outcomeschool.com/blog/how-does-contextual-retrieval-work)
 - When would you put a whole contract in the context window instead of retrieving over it? Defend the answer with numbers.
-  - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)
+  - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms) and [RAG vs CAG](https://outcomeschool.com/blog/rag-vs-cag)
 
 #### Agents and Tool Use
 
