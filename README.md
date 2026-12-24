@@ -83,7 +83,7 @@
 
 ### Prepared and maintained by [Outcome School](https://outcomeschool.com)
 
-> AI and Machine Learning Program by Outcome School: [AI and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning)
+> AI Engineering and Machine Learning Program by Outcome School: [AI Engineering and Machine Learning Program](https://outcomeschool.com/program/ai-and-machine-learning)
 
 ### Follow Outcome School
 
@@ -791,7 +791,7 @@
 - Estimate the KV-cache memory for serving Mistral 7B, and design the rolling-buffer cache that sliding-window attention enables.
   - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
 - You need to quantize a model for a customer's hardware. How do you choose a scheme, and how do you prove quality hasn't regressed?
-  - Answer: [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
+  - Answer: [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work) and [Q4 vs Q5 vs Q8: Which Quantization Should You Use?](https://outcomeschool.com/blog/q4-vs-q5-vs-q8-quantization)
 
 #### Agents and Tool Use
 
