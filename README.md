@@ -231,6 +231,7 @@
 - Compare HNSW, IVF-PQ and flat indexes. How do you pick, and what does recall@k cost in latency?
   - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) and [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw) and [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
 - How do you handle tables, figures and multi-column PDFs in a retrieval pipeline?
+  - Answer: [What is Multimodal RAG and How Does It Work?](https://outcomeschool.com/blog/multimodal-rag)
 - How do you keep an index fresh when the underlying corpus changes continuously?
   - Asked at: [Perplexity](#perplexity), [Cursor](#cursor-anysphere)
 - How do you attribute every claim in a generated answer to a specific retrieved span?
@@ -385,7 +386,7 @@
 - Design a diarisation system and explain how you attribute roles, not just clusters.
   - Asked at: [Abridge](#abridge)
 - How would you build multimodal retrieval over images, video and text in one index?
-  - Answer: [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
+  - Answer: [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work) and [What is Multimodal RAG and How Does It Work?](https://outcomeschool.com/blog/multimodal-rag)
 
 ### AI System Design
 
