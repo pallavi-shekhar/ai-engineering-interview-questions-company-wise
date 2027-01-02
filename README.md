@@ -970,7 +970,7 @@
 #### Evaluation and Observability
 
 - How would you evaluate an agentic coding model on SWE-bench and τ-bench style benchmarks without fooling yourself?
-  - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation)
+  - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation) and [What is SWE-bench and How Does It Work?](https://outcomeschool.com/blog/swe-bench)
 
 ### Alibaba (Qwen)
 
@@ -1671,7 +1671,7 @@
 #### Evaluation and Observability
 
 - How would you evaluate an autonomous software engineering agent? Explain why SWE-bench pass rates mislead.
-  - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation)
+  - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation) and [What is SWE-bench and How Does It Work?](https://outcomeschool.com/blog/swe-bench)
 
 #### Safety, Security and Responsible AI
 
