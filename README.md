@@ -119,7 +119,7 @@
   - Answer: [Math behind √dₖ Scaling Factor in Attention](https://outcomeschool.com/blog/scaling-dot-product-attention) and [Math behind Attention - Q, K, and V](https://outcomeschool.com/blog/math-behind-attention-qkv)
 - What is the KV cache, and what are its memory implications at scale? Derive the formula.
   - Asked at: [OpenAI](#openai), [xAI](#xai), [Mistral AI](#mistral-ai), [Amazon](#amazon-aws), [Apple](#apple), [NVIDIA](#nvidia), [Together AI](#together-ai), [Character.AI](#characterai)
-  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression)
+  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression) and [KV Cache Calculator](https://outcomeschool.com/tools/kv-cache-calculator)
 - What are Multi-Query Attention (MQA) and Grouped-Query Attention (GQA), and what do they trade away?
   - Asked at: [Meta](#meta-superintelligence-labs-fair-llama), [Mistral AI](#mistral-ai)
   - Answer: [Grouped Query Attention](https://outcomeschool.com/blog/grouped-query-attention)
@@ -139,7 +139,7 @@
   - Answer: [Math Behind RoPE (Rotary Position Embedding)](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding) and [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
 - What do the Chinchilla scaling laws say, and how do they differ from earlier scaling intuitions?
   - Asked at: [Anthropic](#anthropic)
-  - Answer: [What are the Chinchilla scaling laws?](https://outcomeschool.com/blog/chinchilla-scaling-laws)
+  - Answer: [What are the Chinchilla scaling laws?](https://outcomeschool.com/blog/chinchilla-scaling-laws) and [LLM Training Cost Calculator](https://outcomeschool.com/tools/llm-training-cost-calculator)
 - What is a mixture-of-experts architecture and how does it scale capacity without scaling FLOPs?
   - Asked at: [Mistral AI](#mistral-ai), [Cohere](#cohere), [DeepSeek](#deepseek), [Moonshot AI](#moonshot-ai-kimi), [Zhipu AI](#zhipu-ai-glm), [Alibaba](#alibaba-qwen)
   - Answer: [Mixture of Experts Explained](https://outcomeschool.com/blog/mixture-of-experts)
@@ -148,7 +148,7 @@
   - Answer: [Decoding InstructGPT](https://outcomeschool.com/blog/decoding-instructgpt) and [Reinforcement Learning from Human Feedback (RLHF)](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf) and [How does Pretraining work?](https://outcomeschool.com/blog/llm-pretraining) and [How does Instruction Tuning work?](https://outcomeschool.com/blog/instruction-tuning)
 - Compare greedy, beam search, top-k, top-p and temperature sampling. When does each fail?
   - Asked at: [Google DeepMind](#google-deepmind-and-google-ai), [Apple](#apple), [Perplexity](#perplexity)
-  - Answer: [How does Temperature control LLM output?](https://outcomeschool.com/blog/how-does-temperature-control-llm-output) and [How do Top-k and Top-p Sampling work?](https://outcomeschool.com/blog/how-do-top-k-and-top-p-sampling-work) and [How do Greedy Decoding and Beam Search differ?](https://outcomeschool.com/blog/greedy-decoding-vs-beam-search)
+  - Answer: [How does Temperature control LLM output?](https://outcomeschool.com/blog/how-does-temperature-control-llm-output) and [How do Top-k and Top-p Sampling work?](https://outcomeschool.com/blog/how-do-top-k-and-top-p-sampling-work) and [How do Greedy Decoding and Beam Search differ?](https://outcomeschool.com/blog/greedy-decoding-vs-beam-search) and [Temperature, Top-k, and Top-p Visualizer](https://outcomeschool.com/tools/temperature-top-k-top-p-visualizer)
 - What is the lost-in-the-middle problem in long contexts and how do you address it?
   - Asked at: [Moonshot AI](#moonshot-ai-kimi)
   - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)
@@ -186,13 +186,13 @@
   - Answer: [How does distributed training work?](https://outcomeschool.com/blog/distributed-training)
 - Estimate the GPU memory needed to serve a 70B model: weights, KV cache, activations, fragmentation.
   - Asked at: [NVIDIA](#nvidia)
-  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [Paged Attention in LLMs](https://outcomeschool.com/blog/paged-attention-in-llms) and [How does an LLM use GPU memory?](https://outcomeschool.com/blog/llm-gpu-memory) and [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model)
+  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [Paged Attention in LLMs](https://outcomeschool.com/blog/paged-attention-in-llms) and [How does an LLM use GPU memory?](https://outcomeschool.com/blog/llm-gpu-memory) and [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model) and [LLM GPU Memory Calculator](https://outcomeschool.com/tools/llm-gpu-memory-calculator)
 - What are TTFT, TPOT, ITL and throughput, and how do they trade against each other?
   - Asked at: [Microsoft](#microsoft), [Apple](#apple), [Perplexity](#perplexity)
   - Answer: [Prefill vs Decode: LLM Inference Optimization](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization) and [The First-Token Latency Problem in LLMs](https://www.youtube.com/watch?v=XD8DD4cEHu0)
 - Do the roofline maths: how many tokens/sec can one H100 produce for a 70B model at batch size 1?
   - Asked at: [NVIDIA](#nvidia), [Together AI](#together-ai)
-  - Answer: [Prefill vs Decode: LLM Inference Optimization](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization)
+  - Answer: [Prefill vs Decode: LLM Inference Optimization](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization) and [LLM GPU Memory Calculator](https://outcomeschool.com/tools/llm-gpu-memory-calculator)
 - When would you choose vLLM vs SGLang vs TensorRT-LLM vs a custom stack?
   - Asked at: [NVIDIA](#nvidia), [Together AI](#together-ai)
   - Answer: [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work), [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work) and [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
@@ -210,7 +210,7 @@
 
 - What chunking strategy would you use for a large technical documentation corpus, and why?
   - Asked at: [Glean](#glean)
-  - Answer: [Chunking Strategies for RAG](https://outcomeschool.com/blog/chunking-strategies-for-rag)
+  - Answer: [Chunking Strategies for RAG](https://outcomeschool.com/blog/chunking-strategies-for-rag) and [RAG Chunking Visualizer](https://outcomeschool.com/tools/rag-chunking-visualizer)
 - How do you choose between a sparse retriever (BM25) and a dense retriever? When do you need both?
   - Asked at: [Microsoft](#microsoft), [Perplexity](#perplexity), [Glean](#glean)
   - Answer: [How does Hybrid Search work?](https://outcomeschool.com/blog/how-does-hybrid-search-work) and [How does BM25 work?](https://outcomeschool.com/blog/bm25) and [How do sparse and dense embeddings differ?](https://outcomeschool.com/blog/sparse-vs-dense-embeddings)
@@ -297,6 +297,7 @@
   - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 - Do the GPU memory maths for full fine-tuning a 7B model in bf16 with Adam. Now with LoRA.
   - Asked at: [Mistral AI](#mistral-ai), [Hugging Face](#hugging-face)
+  - Answer: [Fine-Tuning Memory Calculator](https://outcomeschool.com/tools/llm-fine-tuning-memory-calculator)
 - What is RLVR (RL with verifiable rewards) and where does it beat a learned reward model?
   - Asked at: [Zhipu AI](#zhipu-ai-glm), [Alibaba](#alibaba-qwen), [Sarvam AI](#sarvam-ai), [Scale AI](#scale-ai)
   - Answer: [Group Relative Policy Optimization (GRPO)](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo) and [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
@@ -367,7 +368,7 @@
   - Asked at: [Meta](#meta-superintelligence-labs-fair-llama)
 - Budget the latency for a real-time voice agent: VAD, ASR, LLM, TTS, network. Where does the time go?
   - Asked at: [Sarvam AI](#sarvam-ai), [ElevenLabs](#elevenlabs)
-  - Answer: [Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent), [How do you build a latency budget for a voice AI agent?](https://outcomeschool.com/blog/voice-agent-latency-budget), [How does the voice-to-voice latency of a voice agent get measured?](https://outcomeschool.com/blog/voice-to-voice-latency), [Why does the time-to-first-audio matter more than total response time?](https://outcomeschool.com/blog/time-to-first-audio), [How does speculative LLM generation start replying before the user finishes?](https://outcomeschool.com/blog/speculative-generation-in-voice-agents) and [How do filler phrases hide latency in a voice agent?](https://outcomeschool.com/blog/filler-phrases-in-voice-agents)
+  - Answer: [Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent), [How do you build a latency budget for a voice AI agent?](https://outcomeschool.com/blog/voice-agent-latency-budget), [How does the voice-to-voice latency of a voice agent get measured?](https://outcomeschool.com/blog/voice-to-voice-latency), [Why does the time-to-first-audio matter more than total response time?](https://outcomeschool.com/blog/time-to-first-audio), [How does speculative LLM generation start replying before the user finishes?](https://outcomeschool.com/blog/speculative-generation-in-voice-agents) and [How do filler phrases hide latency in a voice agent?](https://outcomeschool.com/blog/filler-phrases-in-voice-agents) and [Voice Agent Cost Calculator](https://outcomeschool.com/tools/voice-agent-cost-calculator)
 - Design barge-in / interruption handling for a voice agent.
   - Asked at: [ElevenLabs](#elevenlabs)
   - Answer: [Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent), [What is turn-taking in a voice AI agent?](https://outcomeschool.com/blog/what-is-turn-taking-in-a-voice-ai-agent), [What is barge-in in a voice AI agent?](https://outcomeschool.com/blog/what-is-barge-in-in-a-voice-ai-agent), [How does a voice agent tell a real interruption from a cough or background noise?](https://outcomeschool.com/blog/interruption-vs-background-noise) , [How does a voice agent stop speaking instantly when interrupted?](https://outcomeschool.com/blog/stopping-speech-on-interruption), [How does a voice agent truncate its memory to only what the user actually heard?](https://outcomeschool.com/blog/truncating-context-on-interruption), [How does a voice agent recover from a false interruption?](https://outcomeschool.com/blog/false-interruption-recovery) and [How does a voice agent handle the user and agent talking at the same time?](https://outcomeschool.com/blog/overlapping-speech-in-voice-agents)
@@ -751,7 +752,7 @@
 #### Inference, Serving and GPU Performance
 
 - Estimate the KV-cache memory to serve a 70B-class model at 128k context. What do you do when it doesn't fit?
-  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression) and [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model)
+  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression) and [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model) and [KV Cache Calculator](https://outcomeschool.com/tools/kv-cache-calculator)
 - Design a rate limiter for an LLM API where cost scales with tokens, not requests.
 
 #### Fine-Tuning, Post-Training and Alignment
@@ -790,7 +791,7 @@
 #### Inference, Serving and GPU Performance
 
 - Estimate the KV-cache memory for serving Mistral 7B, and design the rolling-buffer cache that sliding-window attention enables.
-  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
+  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work) and [KV Cache Calculator](https://outcomeschool.com/tools/kv-cache-calculator)
 - You need to quantize a model for a customer's hardware. How do you choose a scheme, and how do you prove quality hasn't regressed?
   - Answer: [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work) and [Q4 vs Q5 vs Q8: Which Quantization Should You Use?](https://outcomeschool.com/blog/q4-vs-q5-vs-q8-quantization)
 
@@ -831,7 +832,7 @@
 - You have an embedding model and a reranker. Why sell both? Design the two-stage retrieval pipeline and tell me when the reranker earns its latency.
   - Answer: [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work)
 - An enterprise wants semantic search over ~100M documents but is balking at vector-index cost. Walk me through embedding compression options and the maths.
-  - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
+  - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization) and [Vector Database Calculator](https://outcomeschool.com/tools/vector-database-storage-calculator)
 - How would you evaluate multilingual retrieval quality when employees query in French and Korean over mostly-English documents?
 - A customer 10x'd their indexed documents and reports answer quality “got noticeably worse.” Drive the investigation.
 
@@ -1092,7 +1093,7 @@
 - A Copilot chat feature has a p95 budget of 3 seconds to first useful content. Where does the time go, and how do you cut it?
   - Answer: Explained in this video: [The First-Token Latency Problem in LLMs](https://www.youtube.com/watch?v=XD8DD4cEHu0) and [Prefill vs Decode: LLM Inference Optimization](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization)
 - Estimate the annual serving cost of adding an LLM summary feature for 100 million weekly active users, and how you'd cut it by 10x.
-  - Answer: Explained in this video: [LLM Inference Optimization](https://www.youtube.com/watch?v=jV2sCj4lHYk) and [LLM Inference Optimization](https://outcomeschool.com/blog/llm-inference-optimization)
+  - Answer: Explained in this video: [LLM Inference Optimization](https://www.youtube.com/watch?v=jV2sCj4lHYk) and [LLM Inference Optimization](https://outcomeschool.com/blog/llm-inference-optimization) and [LLM API Cost Calculator](https://outcomeschool.com/tools/llm-api-cost-calculator)
 
 #### AI System Design
 
@@ -1146,7 +1147,7 @@
 - What is Attention in machine learning models? What happens in a neural network if you remove all the hidden layers?
   - Answer: [Math behind Attention - Q, K, and V](https://outcomeschool.com/blog/math-behind-attention-qkv)
 - Discuss precision, recall and F1: when would you prioritise one over the others?
-  - Answer: [Precision vs Recall](https://outcomeschool.com/blog/precision-vs-recall) and [How does a confusion matrix work?](https://outcomeschool.com/blog/confusion-matrix)
+  - Answer: [Precision vs Recall](https://outcomeschool.com/blog/precision-vs-recall) and [How does a confusion matrix work?](https://outcomeschool.com/blog/confusion-matrix) and [Confusion Matrix Calculator](https://outcomeschool.com/tools/confusion-matrix-calculator)
 - How do you handle data imbalance, collinearity, feature selection and regularization?
   - Answer: [Feature Engineering in Machine Learning](https://outcomeschool.com/blog/feature-engineering) and [Regularization in Machine Learning: L1 vs L2](https://outcomeschool.com/blog/regularization-in-machine-learning) and [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 - Explain how you would design and evaluate an A/B test. What is a p-value and how do you interpret it here?
@@ -1198,7 +1199,7 @@
 - Explain post-training quantization versus quantization-aware training. What breaks when you push weights to 2–4 bits, and how do you recover quality?
   - Answer: [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
 - Estimate the KV-cache memory for a 3B on-device model at 4k context, and name the levers that shrink it.
-  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression)
+  - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms) and [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression) and [KV Cache Calculator](https://outcomeschool.com/tools/kv-cache-calculator)
 - Time-to-first-token for your on-device feature is 1.8 s. Walk me through diagnosing and fixing it.
   - Answer: Explained in this video: [The First-Token Latency Problem in LLMs](https://www.youtube.com/watch?v=XD8DD4cEHu0)
 
@@ -1485,7 +1486,7 @@
 #### Fine-Tuning, Post-Training and Alignment
 
 - Fine-tune an 8B model on a single 24 GB GPU. Walk me through the memory maths and the exact stack you'd use.
-  - Answer: [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms) and [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work)
+  - Answer: [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms) and [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work) and [Fine-Tuning Memory Calculator](https://outcomeschool.com/tools/llm-fine-tuning-memory-calculator)
 - You're building a web-scale pretraining corpus (FineWeb-style). Walk me through the pipeline and how you decide whether each filter earns its place.
 
 #### AI System Design
